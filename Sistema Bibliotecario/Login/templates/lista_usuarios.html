@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Usuários</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    table {
+      margin: 30px auto;
+      border-collapse: collapse;
+      width: 80%;
+      background-color: white;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #333;
+      text-align: center;
+    }
+    th {
+      background-color: rgb(128, 150, 3);
+      color: white;
+    }
+    a {
+      color: white;
+      background-color: rgb(4, 3, 94);
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    a:hover {
+      background-color: rgb(2, 2, 70);
+    }
+  </style>
+</head>
+<body>
+  <h2>Usuários Cadastrados</h2>
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Nome</th>
+      <th>Email</th>
+      <th>CPF</th>
+      <th>Telefone</th>
+      <th>Endereço</th>
+      <th>RG</th>
+    </tr>
+    {% for usuario in usuarios %}
+    <tr>
+      <td>{{ usuario[0] }}</td>
+      <td>{{ usuario[1] }}</td>
+      <td>{{ usuario[2] }}</td>
+      <td>{{ usuario[3] }}</td>
+      <td>{{ usuario[5] }}</td>
+      <td>{{ usuario[6] }}</td>
+      <td>{{ usuario[7] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <br>
+  <a href="/">Voltar ao cadastro</a>
+</body>
+</html>

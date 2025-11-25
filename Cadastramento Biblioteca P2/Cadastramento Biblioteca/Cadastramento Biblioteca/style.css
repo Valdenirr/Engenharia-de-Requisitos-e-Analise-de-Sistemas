@@ -1,0 +1,33 @@
+body {
+  font-family: Arial ;
+  background: #f7f7f7;
+  text-align: center;
+  padding: 50px;
+  background-color: rgb(4, 3, 94);
+  background-image: url("teste.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+form {
+  background: rgb(128, 150, 3);
+  text-align: right;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 10px #000000;
+}
+
+h2 {
+  background-color: rgb(128, 150, 3);
+  border-style: solid;
+  padding: 10px;
+  border: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+html {
+  min-height: 100%;
+}
